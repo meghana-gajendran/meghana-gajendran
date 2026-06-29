@@ -76,10 +76,9 @@ class Meghana:
 
 ### fun facts
 
-- i built a container runtime before i fully understood what Docker actually was
-- the ExAge idea started because i kept failing tests on things i thought i knew
-- i once spent 3 hours debugging only to find a missing comma
-- my research is on AI for philosophical texts and it's genuinely the coolest thing i've worked on
+- built a container runtime before i fully understood Docker 😭
+- if i'm building something, there's a good chance AI somehow ends up in it
+- ExAge started because i got tired of realizing i understood topics a lot less than i thought
 
 ---
 
@@ -103,6 +102,3 @@ class Meghana:
   <img src="https://capsule-render.vercel.app/api?type=waving&color=f5c6d8&height=80&section=footer" width="100%"/>
 </div>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=meghana-gajendran&color=c9829e&style=flat-square&label=visitors" />
-</div>
