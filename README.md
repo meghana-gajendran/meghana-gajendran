@@ -17,7 +17,7 @@ class Meghana:
     def __init__(self):
         self.university      = "PES University, Bengaluru"
         self.year            = "4th year CS"
-        self.currently       = "AI Engineering Intern @ RaPa Learning"
+        self.currently       = "Software Engineering Intern @ RaPa Learning"
         self.interests       = ["agentic AI", "LLMs", "ML", "full-stack", "systems"]
         self.researching     = "multilingual audio-grounded Q&A for philosophical texts"
         self.always_down_for = "building something that didn't exist yesterday"
